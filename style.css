@@ -1,0 +1,514 @@
+*{
+    margin: 0px;
+    font-family: sans-serif;
+    border: border-box;
+}
+.navbar-1{
+    height: 38px;
+    background-color: #002649;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.nav-left-content{
+    height: 18px;
+    width: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.left-content{
+    font-size: 0.80rem;
+    height: 100%;
+    width: 80px;
+    display: flex; 
+}
+.left-content p{
+    margin-left: 5px;
+}
+.right-content{
+    font-size: 0.80rem;
+    height: 100%;
+    width: 80px;
+    display: flex;
+}
+.right-content p{
+    margin-left: 5px;
+}
+.nav-center{
+    height: 18px;
+    width: 250px;
+    font-size: 1rem;
+    font-weight: 600px;
+    display: flex;
+}
+.nav-center a{
+    color: white;
+    text-decoration: bold underline;
+}
+.nav-right{
+    height: 18;
+    width: 300px;
+    font-size: 0.80rem;
+    display: flex;
+}
+.rightside-left-content{
+    height: 100%;
+    width: 200px;
+    display: flex;
+}
+.rightside-left-content p{
+    margin-left: 5px;
+}
+.rightside-right-content{
+    height: 100%;
+    width: 100px;
+    display: flex;
+    flex-direction: row;
+}
+.rightside-right-content p{
+    margin-left: 5px;
+}
+.navbar-2{
+    height: 103px;
+    background-color: #002649;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+}
+.navbar2-left-content{
+    height: 32px;
+    width: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+     font-weight: 700; 
+    
+}
+.navbar2-2ndleft-logo{
+    height: 100%;
+    width: 100px;
+}
+.logo{
+    background-image: url("AVI_logo.png");
+    background-size: cover;
+    height: 100%;
+    width: 100px;
+}
+.navbar2-2ndlast-right-content{
+    height: 100%;
+    width: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-weight: 700;
+}
+.hero-section{
+    height: 400px;
+    width: 100%;
+    background-image: url("hero-image1.jpg");
+    background-size: cover;
+    animation-name: heroImage;
+    animation-duration: 15s;
+    animation-timing-function: ease-in;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes heroImage{
+    0%{
+        background-image: url("hero-image1.jpg");
+        background-size: cover;
+    }
+    50%{
+        background-image: url("hero-image2.jpg");
+        background-size: cover;
+    }
+    100%{
+        background-image: url("hero-image3.jpg");
+        background-size: cover;
+    }
+
+}
+
+.main-content{
+   
+  background-color: white; 
+ 
+}
+h1{
+    text-align: center;
+     margin-top: 80px;
+    color: #002649;
+    font-weight: 800;
+    font-size: 30px;
+}
+.main-content p{
+    margin-top: 20px;
+color: black;
+}
+.main-content a{
+    color: #002649;
+}
+.main-content a:hover{
+    color: rgb(247, 183, 66);
+}
+.main-content a:active{
+border: 2px solid skyblue;
+}
+.pics-content{
+    height: 400px;
+    color: gray;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+
+}
+.pic{
+background-size: cover;
+height: 300px;
+width: 200px;
+margin-left: 20px;
+}
+.products{
+    background-color: white;
+    height: 350px;
+    color: #002649;
+}
+.products h3{
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+}
+.products-list{
+    height: 280px;
+    background-color: white;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.product1{
+    height: 260px;
+    width: 210px;
+    text-align: center;
+}
+.img{
+    
+    background-size: cover;
+    height: 200px;
+    width: 200px;
+    margin-bottom: 15px;
+}
+.articles{
+    margin-top: 70px;
+    height: 380px;
+    background-color: gainsboro;
+    color:#002649;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 75px;
+}
+.captured{
+ height: 350px;
+ width: 300px;
+ color:#002649;
+ text-align: center;
+
+}
+.captured i{
+    font-size: 30px;
+    margin-bottom: 5px;
+    
+}
+.captured h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+.captured p{
+    font-size: 1rem;
+}
+.capture-button{
+    font-size: 16px;
+    color: white;
+    background-color: #002649;
+    border-radius: 2px;
+    margin-top: 10px;
+}
+.noteworthy{
+ height: 350px;
+ width: 300px;
+ color:#002649;
+ text-align: center;
+
+}
+.noteworthy i{
+    font-size: 30px;
+    margin-bottom: 5px;
+    
+}
+.noteworthy h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+.noteworthy p{
+    font-size: 1rem;
+}
+.noteworthy-button{
+    margin-top: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: #002649;
+    border-radius: 2px;
+}
+.explore-locations{
+    height: 500px;
+    background-color: white;
+}
+.explore-loctaions h2{
+    margin-top: 20px;
+    color: #002649;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+}
+.locations{
+    height: 400px;
+     display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.new-york{
+    background-image: url("new-york.jpg");
+    background-size: cover;
+    height: 350px;
+    width: 320px;
+}
+.new-york:hover{
+    background-image: url("new-york1.jpg");
+    background-size: cover;
+    height: 350px;
+    width: 320px;
+}
+.miami{
+    background-image: url("miami.jpg");
+    background-size: cover;
+    height: 350px;
+    width: 320px;
+}
+.miami:hover{
+    background-image: url("miami1.jpg");
+    background-size: cover;
+    height: 350px;
+    width: 320px;
+}
+.aspen{
+    background-image: url("aspen.jpg");
+    background-size: cover;
+    height: 350px;
+    width: 320px;
+}
+.aspen:hover{
+    background-image: url("aspen1.jpg");
+    background-size: cover;
+    height: 350px;
+    width: 320px;
+}
+.consign-trade{
+    height: 500px;
+    background-color: gainsboro;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 20px;
+}
+.consign-text{
+    height: 450px;
+    width: 450px;
+    text-align: center;
+    
+}
+.consign-text h1{
+    color: #002649;
+    font-size: 25px;
+    margin-top: 20px;
+}
+.consign-text p{
+    color: black;
+    font-size: 16px;
+}
+.consign-text button{
+    color: white;
+    background-color: #002649;
+    height: 40px;
+    margin-top: 20px;
+}
+.sell-image{
+    background-image: url("sell-image.jpg");
+    background-size: cover;
+    height: 450px;
+    width: 450px;
+}
+.auth-contact-schedule{
+    height: 500px;
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+
+}
+.authentication{
+ height: 400px;
+ width: 300px;
+ color:#002649;
+ text-align: center;
+ background-color: gainsboro;
+ 
+
+}
+.authentication i{
+    font-size: 30px;
+    margin-bottom: 5px;
+    padding-top: 60px;
+    
+}
+.authentication h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+.authentication p{
+    font-size: 1rem;
+    
+}
+.authenticity-button{
+    margin-top: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: #002649;
+    border-radius: 2px;
+}
+.watch-experts{
+ height: 400px;
+ width: 300px;
+ color:#002649;
+ text-align: center;
+ background-color: gainsboro;
+
+}
+.watch-experts i{
+    font-size: 30px;
+    margin-bottom: 5px;
+     padding-top: 60px;
+    
+}
+.watch-experts h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+.watch-experts p{
+    font-size: 1rem;
+}
+.watch-experts-button{
+    margin-top: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: #002649;
+    border-radius: 2px;
+}
+.schedule-appointment{
+ height: 400px;
+ width: 300px;
+ color:#002649;
+ text-align: center;
+ background-color: gainsboro;
+
+}
+.schedule-appointment i{
+    font-size: 30px;
+    margin-bottom: 5px;
+     padding-top: 60px;
+    
+}
+.schedule-appointment h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+.schedule-appointment p{
+    font-size: 1rem;
+}
+.schedule-appointment-button{
+    margin-top: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: #002649;
+    border-radius: 2px;
+}
+.two-year-warranty{
+ height: 400px;
+ width: 300px;
+ color:#002649;
+ text-align: center;
+ background-color: gainsboro;
+
+}
+.two-year-warranty i{
+    font-size: 30px;
+    margin-bottom: 5px;
+     padding-top: 60px;
+    
+}
+.two-year-warranty h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+.two-year-warranty p{
+    font-size: 1rem;
+}
+.two-year-warranty-button{
+    margin-top: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: #002649;
+    border-radius: 2px;
+}
+.foot-panel1{
+    background-color: #002649;
+    height: 200px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+    border-bottom: 0.2px solid white;
+
+}
+.foot-panel1 p{
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.foot-panel1 ul a{
+display: block;
+text-decoration: none;
+color: white;
+}
+.foot-panel2{
+    height: 50px;
+    background-color: #002649;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 15px;
+}
+.foot-panel2 a{
+    text-decoration:none;
+    color: white;
+}
